@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: domain-driven-design
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/domain-driven-design1
+    username: postgres
+    password: 123
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
